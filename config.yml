@@ -17,14 +17,14 @@ pipeline:
   constrain_similarities: true
 - name: EntitySynonymMapper
 - name: FallbackClassifier
-  threshold: 0.6
+  threshold: 0.2
   ambiguity_threshold: 0.1
 
 policies:
 - name: MemoizationPolicy
 - name: RulePolicy
   core_fallback_threshold: 0.6
-  core_fallback_action_name: "utter_fallback"
+  core_fallback_action_name: "action_default_fallback"
   enable_fallback_prediction: true
 - name: TEDPolicy
   max_history: 10

@@ -703,3 +703,16 @@ class ActionSendLocation(Action):
 
         dispatcher.utter_message("Уучлаарай, тэр байршлыг олсонгүй 😅 “байршлууд” гэж бичээд жагсаалтыг хараарай.")
         return []
+
+
+class ActionAutoSetLanguage(Action):
+    def name(self) -> str:
+        return "action_auto_set_language"
+
+    def run(
+        self,
+        dispatcher: CollectingDispatcher,
+        tracker: Tracker,
+        domain: Dict[str, Any],
+    ) -> List[Dict[str, Any]]:
+        return []

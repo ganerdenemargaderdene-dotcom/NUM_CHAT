@@ -3,9 +3,9 @@ version: "3.1"
 intents:
   - greet
   - goodbye
+  - cancel
   - ask_tuition
   - ask_gpa
-  - inform
   - choose_admission_before_2024_2025
   - choose_admission_2024_2025
   - choose_admission_2025_2026
@@ -190,6 +190,11 @@ responses:
         Уучлаарай, ойлгосонгүй. 
         Жишээ нь “төлбөр бодоорой”, “голч бодъё”, “байршлууд” гэж бичээрэй.
 
+  utter_default:
+    - text: |
+        Уучлаарай, ойлгосонгүй. 
+        Жишээ нь “төлбөр бодоорой”, “голч бодъё”, “байршлууд” гэж бичээрэй.
+
   utter_ask_admission_group:
     - text: "Та хэдэн оны элсэгч вэ?"
       buttons:
@@ -233,6 +238,9 @@ responses:
 
   utter_deny:
     - text: "За ойлголоо. Дараа голч бодмоор бол ‘тийм’ эсвэл ‘голч бодъё’ гэж бичээрэй."
+
+  utter_cancelled:
+    - text: "Одоогийн үйлдлийг цуцаллаа."
 
   utter_ask_number_of_courses:
     - text: "Та хэдэн хичээл үзсэн бэ?"
@@ -384,6 +392,7 @@ responses:
         [Student ID]
 
 actions:
+  - action_auto_set_language
   - validate_tuition_form
   - action_calculate_tuition
   - action_set_admission_group_before_2024_2025
